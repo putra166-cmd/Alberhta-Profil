@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Berikutnya</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        h2 {
+            background: blue;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            width: 500px;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            width: 700px;
+            margin: auto;
+            text-align: left;
+            font-size: 16px;
+        }
+
+        /* Tombol kembali */
+        button {
+            padding: 8px 20px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        /* tombol negara */
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            background: #333;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* kotak info */
+        .info-box {
+            width: 700px;
+            margin: 20px auto;
+            padding: 15px;
+            border: 2px solid #999;
+            border-radius: 10px;
+            display: none;
+            background: #f9f9f9;
+        }
+
+        /* gambar dan teks */
+        .item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .item img {
+            width: 125px;
+            height: 125px;
+            border-radius: 10px;
+            margin-right: 15px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Info Negara-Negara</h2>
+
+<div class="container">
+    <p>Silakan pilih salah satu negara di bawah ini untuk melihat:</p>
+    <ul>
+        <li>Makanan khas</li>
+        <li>Mata uang</li>
+        <li>Film viral</li>
+    </ul>
+
+    <a href="profil.html"><button>Kembali ke Profil</button></a>
+
+    <br><br><hr><br>
+
+    <h3>Pilih Negara:</h3>
+
+    <div>
+        <div class="btn" onclick="showInfo('china')">China</div>
+        <div class="btn" onclick="showInfo('thailand')">Thailand</div>
+        <div class="btn" onclick="showInfo('korea')">Korea Selatan</div>
+    </div>
+
+
+    <!-- CHINA -->
+    <div id="china" class="info-box">
+        <h3>🇨🇳 China</h3>
+
+        <h4>Makanan Khas:</h4>
+        <div class="item"><img src="jpg/Dumpling.jpeg"><span>Dumpling (Jiaozi / 餃子)</span></div>
+        <div class="item"><img src="jpg/Mapo tofu.jpeg"><span>Mapo Tofu (麻婆豆腐)</span></div>
+
+        <h4>Mata Uang:</h4>
+        <div class="item"><img src="jpg/Yuan.jpeg"><span>Yuan / RMB (人民币)</span></div>
+
+        <h4>Film Viral:</h4>
+        <div class="item"><img src="jpg/Ne Zha.jpeg"><span>Ne Zha 2 (哪吒2)</span></div>
+        <div class="item"><img src="jpg/china town.jpg"><span>Detective Chinatown 1900 (唐探1900)</span></div>
+    </div>
+
+
+    <!-- THAILAND -->
+    <div id="thailand" class="info-box">
+        <h3>🇹🇭 Thailand</h3>
+
+        <h4>Makanan Khas:</h4>
+        <div class="item"><img src="jpg/Pad Thai.jpeg"><span>Pad Thai (ผัดไทย)</span></div>
+        <div class="item"><img src="jpg/Tom Yum Goong.jpeg"><span>Tom Yum Goong (ต้มยำกุ้ง)</span></div>
+
+        <h4>Mata Uang:</h4>
+        <div class="item"><img src="jpg/Bhat.jpeg"><span>Baht (฿)</span></div>
+
+        <h4>Film Viral:</h4>
+        <div class="item"><img src="jpg/Death Whisperer 3.jpeg"><span>Death Whisperer 3</span></div>
+        <div class="item"><img src="jpg/How to Make Millions Before Grandma Dies.jpeg"><span>How to Make Millions Before Grandma Dies</span></div>
+    </div>
+
+
+    <!-- KOREA -->
+    <div id="korea" class="info-box">
+        <h3>🇰🇷 Korea Selatan</h3>
+
+        <h4>Makanan Khas:</h4>
+        <div class="item"><img src="jpg/Kimchi.jpeg"><span>Kimchi (김치)</span></div>
+        <div class="item"><img src="jpg/Bulgogi.jpeg"><span>Bulgogi (불고기)</span></div>
+
+        <h4>Mata Uang:</h4>
+        <div class="item"><img src="jpg/Won.jpeg"><span>Won (₩)</span></div>
+
+        <h4>Film Viral:</h4>
+        <div class="item"><img src="jpg/Train to Busan.jpeg"><span>Train to Busan</span></div>
+        <div class="item"><img src="jpg/Boss.jpeg"><span>Boss (보스)</span></div>
+    </div>
+
+</div>
+
+<script>
+    function showInfo(id) {
+        document.getElementById("china").style.display = "none";
+        document.getElementById("thailand").style.display = "none";
+        document.getElementById("korea").style.display = "none";
+
+        document.getElementById(id).style.display = "block";
+    }
+</script>
+
+</body>
+</html>
